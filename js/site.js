@@ -88,6 +88,7 @@
       const c = src.cloneNode(true);
       ['tabindex', 'role', 'aria-label'].forEach(k => c.removeAttribute(k));
       c.classList.remove('rv', 'pre', 'in');
+      c.querySelectorAll('img').forEach(im => { im.sizes = '100vw'; im.loading = 'eager'; });
       c.style.width = 'min(100%, calc((100svh - 128px) * ' + ratioOf(src).toFixed(4) + '))';
       stage.replaceChildren(c);
       count.textContent = (idx + 1) + ' / ' + items.length;
