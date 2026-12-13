@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ota yhteyttä | Anu Kiiruna</title>
+<meta name="description" content="Ota yhteyttä valokuvaaja Anu Kiirunaan: anu@kiiruna.com, Instagram @anukiiruna.">
+<link rel="canonical" href="https://azhemin.github.io/kiiruna-testi/yhteys.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Anu Kiiruna">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:title" content="Ota yhteyttä">
+<meta property="og:description" content="Ota yhteyttä valokuvaaja Anu Kiirunaan: anu@kiiruna.com, Instagram @anukiiruna.">
+<meta property="og:url" content="https://azhemin.github.io/kiiruna-testi/yhteys.html">
+<meta property="og:image" content="https://azhemin.github.io/kiiruna-testi/img/og-kiiruna.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#000000">
+<link rel="preload" href="fonts/jost.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#sisalto">Siirry sisältöön</a>
+
+<header class="top on-photo">
+  <a class="brand" href="index.html">Anu Kiiruna</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Valikko</button>
+  <nav class="nav" id="nav" aria-label="Päävalikko">
+    <a href="projektit.html">Projektit</a>
+    <a href="muotokuvat.html">Muotokuvat</a>
+    <a href="konseptointi.html">Konseptointi</a>
+    <a href="minusta.html">Minusta</a>
+    <a href="yhteys.html" aria-current="page">Ota yhteyttä</a>
+  </nav>
+</header>
+
+<main id="sisalto">
+<section class="phead photo big t-ice">
+    <div class="bandimg" data-par aria-hidden="true"><img src="img/bg/sumuaurinko-2000.jpg" srcset="img/bg/sumuaurinko-1200.jpg 1200w, img/bg/sumuaurinko-2000.jpg 2000w" sizes="100vw" alt="" style="object-position:72% 50%"></div>
+    <div class="wrap">
+      <h1>Ota yhteyttä</h1>
+      <p class="intro">Hyvä kuva syntyy yhteistyöstä, joka on kuin tanssi. Kirjoita minulle.</p>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap sec">
+      <h2 class="vlabel">Yhteys</h2>
+      <div>
+        <dl class="clist">
+          <div><dt>Sähköposti</dt><dd><a href="mailto:anu@kiiruna.com">anu@kiiruna.com</a><button class="copy" type="button" data-copy="anu@kiiruna.com">Kopioi osoite</button></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/anukiiruna/">@anukiiruna</a></dd></div>
+          <div><dt>Paikka</dt><dd>Helsinki</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="band band-form" id="viesti">
+    <div class="wrap sec">
+      <h2 class="vlabel">Viesti</h2>
+      <div>
+        <p class="lead">Kerro, mitä sinulla on mielessä.</p>
+        <form class="cform" action="laheta.php" method="post" data-to="anu@kiiruna.com" novalidate>
+          <div class="f-row">
+            <div class="field">
+              <label for="f-nimi">Nimi</label>
+              <input id="f-nimi" name="nimi" type="text" autocomplete="name" required aria-describedby="f-nimi-err">
+              <p class="f-err" id="f-nimi-err" hidden>Kirjoita nimesi.</p>
+            </div>
+            <div class="field">
+              <label for="f-email">Sähköposti</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+              <p class="f-err" id="f-email-err" hidden>Tarkista sähköpostiosoite.</p>
+            </div>
+          </div>
+          <fieldset class="field">
+            <legend>Aihe</legend>
+            <div class="chips">
+              <label><input type="radio" name="aihe" value="Muotokuva"><span>Muotokuva</span></label>
+              <label><input type="radio" name="aihe" value="Konseptointi"><span>Konseptointi</span></label>
+              <label><input type="radio" name="aihe" value="Yhteistyö"><span>Yhteistyö</span></label>
+              <label><input type="radio" name="aihe" value="Näyttely tai julkaisu"><span>Näyttely tai julkaisu</span></label>
+              <label><input type="radio" name="aihe" value="Muu asia"><span>Muu asia</span></label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="f-viesti">Viesti</label>
+            <textarea id="f-viesti" name="viesti" rows="6" required aria-describedby="f-viesti-err"></textarea>
+            <p class="f-err" id="f-viesti-err" hidden>Kirjoita viesti.</p>
+          </div>
+          <div class="hp" aria-hidden="true"><label>Jätä tämä kenttä tyhjäksi <input type="text" name="tyhja" tabindex="-1" autocomplete="off"></label></div>
+          <input type="hidden" name="kesto" value="">
+          <div class="f-foot">
+            <button class="send" type="submit">Lähetä viesti <span aria-hidden="true">→</span></button>
+            <p class="f-note">Viesti tulee suoraan sähköpostiini. Lue, miten käsittelen tietojasi: <a href="tietosuoja.html">tietosuojaseloste</a>.</p>
+          </div>
+          <p class="f-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap grid">
+    <div>
+      <img class="foot-logo" src="img/kiiruna-logo.png" alt="" width="768" height="504">
+      <p>Anu Kiiruna<br>Valokuvaaja, Helsinki</p>
+    </div>
+    <div>
+      <p class="fl">Yhteys</p>
+      <a href="mailto:anu@kiiruna.com">anu@kiiruna.com</a><br>
+      <a href="https://www.instagram.com/anukiiruna/">Instagram @anukiiruna</a>
+    </div>
+    <nav aria-label="Alavalikko">
+      <p class="fl">Sivut</p>
+      <a href="projektit.html">Projektit</a>
+      <a href="muotokuvat.html">Muotokuvat</a>
+      <a href="konseptointi.html">Konseptointi</a>
+      <a href="minusta.html">Minusta</a>
+      <a href="yhteys.html">Ota yhteyttä</a>
+    </nav>
+  </div>
+  <div class="wrap foot-end"><small>&copy; 2026 Anu Kiiruna. Kuvat ja tekstit: Anu Kiiruna. <a href="tietosuoja.html">Tietosuojaseloste</a></small><span class="swatches" role="img" aria-label="Brändin värikartta: viininpunainen, oranssi, roosa, musta ja jäänsininen"><i></i><i></i><i></i><i></i><i></i></span></div>
+</footer>
+
+<script src="js/site.js"></script>
+</body>
+</html>
